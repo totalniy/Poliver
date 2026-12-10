@@ -1,0 +1,724 @@
+{
+  "_comment": "Каталог серверов Poliver. schema растёт, когда меняется оформление: старый онлайн-каталог тогда не перетирает встроенный.",
+  "schema": 2,
+  "remoteList": "https://raw.githubusercontent.com/totalniy/Poliver/main/distribution/servers.json",
+  "news": [
+    {
+      "title": "Poliver 1.4",
+      "text": "16 языков, Discord-статус, аккаунты Poliver и рамка окна.",
+      "date": "2026-12-11",
+      "i18n": {
+        "en": {
+          "title": "Poliver 1.4",
+          "text": "16 languages, Discord status, Poliver accounts and a window frame."
+        },
+        "uk": {
+          "title": "Poliver 1.4",
+          "text": "16 мов, статус у Discord, акаунти Poliver і рамка вікна."
+        },
+        "be": {
+          "title": "Poliver 1.4",
+          "text": "16 моў, статус у Discord, акаўнты Poliver і рамка акна."
+        },
+        "kk": {
+          "title": "Poliver 1.4",
+          "text": "16 тіл, Discord мәртебесі, Poliver аккаунттары және терезе жиегі."
+        },
+        "uz": {
+          "title": "Poliver 1.4",
+          "text": "16 til, Discord holati, Poliver akkauntlari va oyna ramkasi."
+        },
+        "ky": {
+          "title": "Poliver 1.4",
+          "text": "16 тил, Discord статусу, Poliver аккаунттары жана терезе алкагы."
+        },
+        "tg": {
+          "title": "Poliver 1.4",
+          "text": "16 забон, ҳолат дар Discord, ҳисобҳои Poliver ва чаҳорчӯбаи равзана."
+        },
+        "tk": {
+          "title": "Poliver 1.4",
+          "text": "16 dil, Discord ýagdaýy, Poliver hasaplary we penjire çarçuwasy."
+        },
+        "az": {
+          "title": "Poliver 1.4",
+          "text": "16 dil, Discord statusu, Poliver hesabları və pəncərə çərçivəsi."
+        },
+        "hy": {
+          "title": "Poliver 1.4",
+          "text": "16 լեզու, Discord կարգավիճակ, Poliver հաշիվներ և պատուհանի շրջանակ։"
+        },
+        "ka": {
+          "title": "Poliver 1.4",
+          "text": "16 ენა, Discord-ის სტატუსი, Poliver ანგარიშები და ფანჯრის ჩარჩო."
+        },
+        "ro": {
+          "title": "Poliver 1.4",
+          "text": "16 limbi, status în Discord, conturi Poliver și ramă pentru fereastră."
+        },
+        "lv": {
+          "title": "Poliver 1.4",
+          "text": "16 valodas, Discord statuss, Poliver konti un loga rāmis."
+        },
+        "lt": {
+          "title": "Poliver 1.4",
+          "text": "16 kalbų, Discord būsena, Poliver paskyros ir lango rėmelis."
+        },
+        "et": {
+          "title": "Poliver 1.4",
+          "text": "16 keelt, Discordi olek, Poliveri kontod ja aknaraam."
+        }
+      }
+    },
+    {
+      "title": "Monotopia",
+      "text": "Зимнее обновление: снег, новые гимы и рейды.",
+      "date": "2026-12-10",
+      "i18n": {
+        "en": {
+          "text": "Winter update: snow, new gyms and raids."
+        },
+        "uk": {
+          "text": "Зимове оновлення: сніг, нові гими й рейди."
+        },
+        "be": {
+          "text": "Зімовае абнаўленне: снег, новыя гімы і рэйды."
+        },
+        "kk": {
+          "text": "Қысқы жаңарту: қар, жаңа гимдер мен рейдтер."
+        },
+        "uz": {
+          "text": "Qishki yangilanish: qor, yangi gimlar va reydlar."
+        },
+        "ky": {
+          "text": "Кышкы жаңыртуу: кар, жаңы гимдер жана рейддер."
+        },
+        "tg": {
+          "text": "Навсозии зимистонӣ: барф, гимҳо ва рейдҳои нав."
+        },
+        "tk": {
+          "text": "Gyşky täzelenme: gar, täze gimler we reýdler."
+        },
+        "az": {
+          "text": "Qış yeniləməsi: qar, yeni gimlər və reydlər."
+        },
+        "hy": {
+          "text": "Ձմեռային թարմացում՝ ձյուն, նոր գիմեր և ռեյդեր։"
+        },
+        "ka": {
+          "text": "ზამთრის განახლება: თოვლი, ახალი გიმები და რეიდები."
+        },
+        "ro": {
+          "text": "Actualizare de iarnă: zăpadă, săli și raiduri noi."
+        },
+        "lv": {
+          "text": "Ziemas atjauninājums: sniegs, jaunas zāles un reidi."
+        },
+        "lt": {
+          "text": "Žiemos atnaujinimas: sniegas, naujos salės ir reidai."
+        },
+        "et": {
+          "text": "Talveuuendus: lumi, uued jõusaalid ja reidid."
+        }
+      }
+    }
+  ],
+  "servers": [
+    {
+      "id": "monotopia",
+      "name": "Monotopia",
+      "tagline": "Покемоны в Minecraft · Cobblemon",
+      "description": "Лови покемонов, собирай команду и проходи гимы вместе с друзьями. Здесь вас ждёт свой регион покемонов — Моска, с покемонами, которых больше нигде нет.",
+      "tags": [
+        "Cobblemon",
+        "Minecraft 1.21.1",
+        "170+ модов",
+        "Выживание"
+      ],
+      "features": [
+        {
+          "icon": "region",
+          "title": "Регион Моска",
+          "text": "Свои покемоны от TMT"
+        },
+        {
+          "icon": "gym",
+          "title": "Гимы и лидеры",
+          "text": "Собери все значки"
+        },
+        {
+          "icon": "trophy",
+          "title": "PvP-рейтинг",
+          "text": "Бои и турниры тренеров"
+        },
+        {
+          "icon": "raid",
+          "title": "Рейды",
+          "text": "Сильные покемоны для команды"
+        },
+        {
+          "icon": "phone",
+          "title": "Телефон тренера",
+          "text": "Карта, гиды и друзья"
+        },
+        {
+          "icon": "camera",
+          "title": "Фотосессии",
+          "text": "Снимки с покемонами"
+        }
+      ],
+      "address": "ip199-83-103-250.joinserver.xyz:25632",
+      "minecraft": "1.21.1",
+      "loader": {
+        "type": "neoforge",
+        "version": "21.1.264"
+      },
+      "java": "java-runtime-delta",
+      "manifest": "https://raw.githubusercontent.com/totalniy/Poliver/main/distribution/monotopia/manifest.json",
+      "theme": "monotopia",
+      "memoryMb": 6144,
+      "i18n": {
+        "en": {
+          "tagline": "Pokémon in Minecraft · Cobblemon",
+          "description": "Catch Pokémon, build your team and beat the gyms with friends. Your own Pokémon region awaits — Moska, with Pokémon you won't find anywhere else.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ mods",
+            "Survival"
+          ],
+          "features": [
+            {
+              "title": "Moska region",
+              "text": "Custom Pokémon by TMT"
+            },
+            {
+              "title": "Gyms and leaders",
+              "text": "Collect every badge"
+            },
+            {
+              "title": "PvP ranking",
+              "text": "Trainer battles and tournaments"
+            },
+            {
+              "title": "Raids",
+              "text": "Strong Pokémon for teams"
+            },
+            {
+              "title": "Trainer phone",
+              "text": "Map, guides and friends"
+            },
+            {
+              "title": "Photo sessions",
+              "text": "Snapshots with Pokémon"
+            }
+          ]
+        },
+        "uk": {
+          "tagline": "Покемони в Minecraft · Cobblemon",
+          "description": "Лови покемонів, збирай команду й проходь гими разом із друзями. На тебе чекає власний регіон покемонів — Моска, з покемонами, яких більше ніде немає.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ модів",
+            "Виживання"
+          ],
+          "features": [
+            {
+              "title": "Регіон Моска",
+              "text": "Власні покемони від TMT"
+            },
+            {
+              "title": "Гими та лідери",
+              "text": "Збери всі значки"
+            },
+            {
+              "title": "PvP-рейтинг",
+              "text": "Бої та турніри тренерів"
+            },
+            {
+              "title": "Рейди",
+              "text": "Сильні покемони для команди"
+            },
+            {
+              "title": "Телефон тренера",
+              "text": "Мапа, гіди й друзі"
+            },
+            {
+              "title": "Фотосесії",
+              "text": "Знімки з покемонами"
+            }
+          ]
+        },
+        "be": {
+          "tagline": "Пакемоны ў Minecraft · Cobblemon",
+          "description": "Лаві пакемонаў, збірай каманду і праходзь гімы разам з сябрамі. Цябе чакае свой рэгіён пакемонаў — Моска, з пакемонамі, якіх больш нідзе няма.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ модаў",
+            "Выжыванне"
+          ],
+          "features": [
+            {
+              "title": "Рэгіён Моска",
+              "text": "Свае пакемоны ад TMT"
+            },
+            {
+              "title": "Гімы і лідары",
+              "text": "Збяры ўсе значкі"
+            },
+            {
+              "title": "PvP-рэйтынг",
+              "text": "Бітвы і турніры трэнераў"
+            },
+            {
+              "title": "Рэйды",
+              "text": "Моцныя пакемоны для каманды"
+            },
+            {
+              "title": "Тэлефон трэнера",
+              "text": "Карта, гіды і сябры"
+            },
+            {
+              "title": "Фотасесіі",
+              "text": "Здымкі з пакемонамі"
+            }
+          ]
+        },
+        "kk": {
+          "tagline": "Minecraft-тағы покемондар · Cobblemon",
+          "description": "Покемондарды ұста, команда жина және достарыңмен бірге гимдерден өт. Сені өз покемон аймағы — Моска күтеді, онда басқа ешқайда жоқ покемондар бар.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ мод",
+            "Аман қалу"
+          ],
+          "features": [
+            {
+              "title": "Моска аймағы",
+              "text": "TMT-тің өз покемондары"
+            },
+            {
+              "title": "Гимдер мен көшбасшылар",
+              "text": "Барлық белгілерді жина"
+            },
+            {
+              "title": "PvP рейтингі",
+              "text": "Жаттықтырушылар шайқасы мен турнирлер"
+            },
+            {
+              "title": "Рейдтер",
+              "text": "Команда үшін күшті покемондар"
+            },
+            {
+              "title": "Жаттықтырушы телефоны",
+              "text": "Карта, нұсқаулықтар және достар"
+            },
+            {
+              "title": "Фотосессиялар",
+              "text": "Покемондармен суреттер"
+            }
+          ]
+        },
+        "uz": {
+          "tagline": "Minecraftda pokemonlar · Cobblemon",
+          "description": "Pokemonlarni tut, jamoa yig'ib, do'stlar bilan gimlardan o't. Seni o'z pokemon mintaqasi — Moska kutmoqda, unda boshqa hech qayerda yo'q pokemonlar bor.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ mod",
+            "Omon qolish"
+          ],
+          "features": [
+            {
+              "title": "Moska mintaqasi",
+              "text": "TMTning o'z pokemonlari"
+            },
+            {
+              "title": "Gimlar va liderlar",
+              "text": "Barcha nishonlarni yig'"
+            },
+            {
+              "title": "PvP reytingi",
+              "text": "Trenerlar janglari va turnirlar"
+            },
+            {
+              "title": "Reydlar",
+              "text": "Jamoa uchun kuchli pokemonlar"
+            },
+            {
+              "title": "Trener telefoni",
+              "text": "Xarita, qo'llanmalar va do'stlar"
+            },
+            {
+              "title": "Fotosessiyalar",
+              "text": "Pokemonlar bilan suratlar"
+            }
+          ]
+        },
+        "ky": {
+          "tagline": "Minecraft'тагы покемондор · Cobblemon",
+          "description": "Покемондорду карма, команда чогулт жана досторуң менен гимдерден өт. Сени өз покемон аймагы — Моска күтүп турат, анда башка эч жерде жок покемондор бар.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ мод",
+            "Аман калуу"
+          ],
+          "features": [
+            {
+              "title": "Моска аймагы",
+              "text": "TMT'нин өз покемондору"
+            },
+            {
+              "title": "Гимдер жана лидерлер",
+              "text": "Бардык белгилерди чогулт"
+            },
+            {
+              "title": "PvP рейтинги",
+              "text": "Тренерлердин салгылашы жана турнирлер"
+            },
+            {
+              "title": "Рейддер",
+              "text": "Команда үчүн күчтүү покемондор"
+            },
+            {
+              "title": "Тренер телефону",
+              "text": "Карта, колдонмолор жана достор"
+            },
+            {
+              "title": "Фотосессиялар",
+              "text": "Покемондор менен сүрөттөр"
+            }
+          ]
+        },
+        "tg": {
+          "tagline": "Покемонҳо дар Minecraft · Cobblemon",
+          "description": "Покемонҳоро дошта гир, даста ҷамъ кун ва бо дӯстон гимҳоро гузар. Туро минтақаи худи покемонҳо — Моска интизор аст, бо покемонҳое, ки дигар ҷое нестанд.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ мод",
+            "Наҷот"
+          ],
+          "features": [
+            {
+              "title": "Минтақаи Моска",
+              "text": "Покемонҳои худи TMT"
+            },
+            {
+              "title": "Гимҳо ва пешвоён",
+              "text": "Ҳамаи нишонҳоро ҷамъ кун"
+            },
+            {
+              "title": "Рейтинги PvP",
+              "text": "Набардҳо ва мусобиқаҳои тренерҳо"
+            },
+            {
+              "title": "Рейдҳо",
+              "text": "Покемонҳои қавӣ барои даста"
+            },
+            {
+              "title": "Телефони тренер",
+              "text": "Харита, роҳнамоҳо ва дӯстон"
+            },
+            {
+              "title": "Фотосессияҳо",
+              "text": "Аксҳо бо покемонҳо"
+            }
+          ]
+        },
+        "tk": {
+          "tagline": "Minecraft-da pokemonlar · Cobblemon",
+          "description": "Pokemonlary tut, topar ýygna we dostlaryň bilen gimlerden geç. Seni öz pokemon sebiti — Moska garaşýar, onda başga hiç ýerde ýok pokemonlar bar.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ mod",
+            "Diri galmak"
+          ],
+          "features": [
+            {
+              "title": "Moska sebiti",
+              "text": "TMT-niň öz pokemonlary"
+            },
+            {
+              "title": "Gimler we liderler",
+              "text": "Ähli nyşanlary ýygna"
+            },
+            {
+              "title": "PvP reýtingi",
+              "text": "Tälimçileriň söweşleri we ýaryşlary"
+            },
+            {
+              "title": "Reýdler",
+              "text": "Topar üçin güýçli pokemonlar"
+            },
+            {
+              "title": "Tälimçi telefony",
+              "text": "Karta, gollanmalar we dostlar"
+            },
+            {
+              "title": "Fotosessiýalar",
+              "text": "Pokemonlar bilen suratlar"
+            }
+          ]
+        },
+        "az": {
+          "tagline": "Minecraft-da pokemonlar · Cobblemon",
+          "description": "Pokemonları tut, komanda yığ və dostlarınla gimləri keç. Səni öz pokemon regionu — Moska gözləyir, başqa heç yerdə olmayan pokemonlarla.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ mod",
+            "Sağ qalma"
+          ],
+          "features": [
+            {
+              "title": "Moska regionu",
+              "text": "TMT-nin öz pokemonları"
+            },
+            {
+              "title": "Gimlər və liderlər",
+              "text": "Bütün nişanları topla"
+            },
+            {
+              "title": "PvP reytinqi",
+              "text": "Trenerlərin döyüşləri və turnirlər"
+            },
+            {
+              "title": "Reydlər",
+              "text": "Komanda üçün güclü pokemonlar"
+            },
+            {
+              "title": "Trener telefonu",
+              "text": "Xəritə, bələdçilər və dostlar"
+            },
+            {
+              "title": "Fotosessiyalar",
+              "text": "Pokemonlarla şəkillər"
+            }
+          ]
+        },
+        "hy": {
+          "tagline": "Պոկեմոններ Minecraft-ում · Cobblemon",
+          "description": "Բռնիր պոկեմոններ, հավաքիր թիմ և անցիր գիմերը ընկերների հետ։ Քեզ սպասում է պոկեմոնների քո տարածաշրջանը՝ Մոսկան, պոկեմոններով, որոնք ուրիշ ոչ մի տեղ չկան։",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ մոդ",
+            "Գոյատևում"
+          ],
+          "features": [
+            {
+              "title": "Մոսկա տարածաշրջան",
+              "text": "TMT-ի սեփական պոկեմոններ"
+            },
+            {
+              "title": "Գիմեր և առաջնորդներ",
+              "text": "Հավաքիր բոլոր կրծքանշանները"
+            },
+            {
+              "title": "PvP վարկանիշ",
+              "text": "Մարզիչների մարտեր և մրցաշարեր"
+            },
+            {
+              "title": "Ռեյդեր",
+              "text": "Ուժեղ պոկեմոններ թիմի համար"
+            },
+            {
+              "title": "Մարզչի հեռախոս",
+              "text": "Քարտեզ, ուղեցույցներ և ընկերներ"
+            },
+            {
+              "title": "Ֆոտոսեսիաներ",
+              "text": "Լուսանկարներ պոկեմոնների հետ"
+            }
+          ]
+        },
+        "ka": {
+          "tagline": "პოკემონები Minecraft-ში · Cobblemon",
+          "description": "დაიჭირე პოკემონები, შეკრიბე გუნდი და გაიარე გიმები მეგობრებთან ერთად. შენ გელოდება პოკემონების საკუთარი რეგიონი — მოსკა, პოკემონებით, რომლებიც სხვაგან არსად არის.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ მოდი",
+            "გადარჩენა"
+          ],
+          "features": [
+            {
+              "title": "რეგიონი მოსკა",
+              "text": "TMT-ის საკუთარი პოკემონები"
+            },
+            {
+              "title": "გიმები და ლიდერები",
+              "text": "შეაგროვე ყველა სამკერდე ნიშანი"
+            },
+            {
+              "title": "PvP რეიტინგი",
+              "text": "მწვრთნელების ბრძოლები და ტურნირები"
+            },
+            {
+              "title": "რეიდები",
+              "text": "ძლიერი პოკემონები გუნდისთვის"
+            },
+            {
+              "title": "მწვრთნელის ტელეფონი",
+              "text": "რუკა, გიდები და მეგობრები"
+            },
+            {
+              "title": "ფოტოსესიები",
+              "text": "ფოტოები პოკემონებთან"
+            }
+          ]
+        },
+        "ro": {
+          "tagline": "Pokémon în Minecraft · Cobblemon",
+          "description": "Prinde Pokémoni, formează-ți echipa și învinge sălile împreună cu prietenii. Te așteaptă propria regiune Pokémon — Moska, cu Pokémoni pe care nu-i găsești altundeva.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ moduri",
+            "Supraviețuire"
+          ],
+          "features": [
+            {
+              "title": "Regiunea Moska",
+              "text": "Pokémoni proprii de la TMT"
+            },
+            {
+              "title": "Săli și lideri",
+              "text": "Adună toate insignele"
+            },
+            {
+              "title": "Clasament PvP",
+              "text": "Lupte și turnee de antrenori"
+            },
+            {
+              "title": "Raiduri",
+              "text": "Pokémoni puternici pentru echipă"
+            },
+            {
+              "title": "Telefonul antrenorului",
+              "text": "Hartă, ghiduri și prieteni"
+            },
+            {
+              "title": "Ședințe foto",
+              "text": "Poze cu Pokémoni"
+            }
+          ]
+        },
+        "lv": {
+          "tagline": "Pokemoni Minecraft · Cobblemon",
+          "description": "Ķer pokemonus, savāc komandu un uzvari zāles kopā ar draugiem. Tevi gaida pašiem savs pokemonu reģions — Moska, ar pokemoniem, kādu nav nekur citur.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ modi",
+            "Izdzīvošana"
+          ],
+          "features": [
+            {
+              "title": "Moskas reģions",
+              "text": "TMT pašu pokemoni"
+            },
+            {
+              "title": "Zāles un līderi",
+              "text": "Savāc visas nozīmītes"
+            },
+            {
+              "title": "PvP reitings",
+              "text": "Treneru cīņas un turnīri"
+            },
+            {
+              "title": "Reidi",
+              "text": "Spēcīgi pokemoni komandai"
+            },
+            {
+              "title": "Trenera telefons",
+              "text": "Karte, ceļveži un draugi"
+            },
+            {
+              "title": "Fotosesijas",
+              "text": "Bildes ar pokemoniem"
+            }
+          ]
+        },
+        "lt": {
+          "tagline": "Pokemonai Minecraft · Cobblemon",
+          "description": "Gaudyk pokemonus, burk komandą ir įveik sales su draugais. Tavęs laukia savas pokemonų regionas — Moska, su pokemonais, kurių nėra niekur kitur.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ modų",
+            "Išgyvenimas"
+          ],
+          "features": [
+            {
+              "title": "Moskos regionas",
+              "text": "Nuosavi TMT pokemonai"
+            },
+            {
+              "title": "Salės ir lyderiai",
+              "text": "Surink visus ženklelius"
+            },
+            {
+              "title": "PvP reitingas",
+              "text": "Trenerių kovos ir turnyrai"
+            },
+            {
+              "title": "Reidai",
+              "text": "Stiprūs pokemonai komandai"
+            },
+            {
+              "title": "Trenerio telefonas",
+              "text": "Žemėlapis, gidai ir draugai"
+            },
+            {
+              "title": "Fotosesijos",
+              "text": "Nuotraukos su pokemonais"
+            }
+          ]
+        },
+        "et": {
+          "tagline": "Pokemonid Minecraftis · Cobblemon",
+          "description": "Püüa pokemone, pane kokku meeskond ja võida jõusaalid koos sõpradega. Sind ootab oma pokemonide piirkond — Moska, pokemonidega, keda mujalt ei leia.",
+          "tags": [
+            "Cobblemon",
+            "Minecraft 1.21.1",
+            "170+ modi",
+            "Ellujäämine"
+          ],
+          "features": [
+            {
+              "title": "Moska piirkond",
+              "text": "TMT omad pokemonid"
+            },
+            {
+              "title": "Jõusaalid ja liidrid",
+              "text": "Kogu kõik märgid"
+            },
+            {
+              "title": "PvP edetabel",
+              "text": "Treenerite lahingud ja turniirid"
+            },
+            {
+              "title": "Reidid",
+              "text": "Tugevad pokemonid meeskonnale"
+            },
+            {
+              "title": "Treeneri telefon",
+              "text": "Kaart, juhendid ja sõbrad"
+            },
+            {
+              "title": "Fotosessioonid",
+              "text": "Pildid pokemonidega"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
