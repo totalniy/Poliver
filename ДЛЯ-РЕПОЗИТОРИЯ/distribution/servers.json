@@ -1,0 +1,18 @@
+{
+  "_comment": "Встроенный список серверов. Актуальный список лаунчер берёт по remoteList, если он доступен.",
+  "remoteList": "https://raw.githubusercontent.com/totalniy/Poliver/main/distribution/servers.json",
+  "servers": [
+    {
+      "id": "monotopia",
+      "name": "Монотопия",
+      "tagline": "Cobblemon · NeoForge 1.21.1",
+      "address": "ip199-83-103-250.joinserver.xyz:25632",
+      "minecraft": "1.21.1",
+      "loader": { "type": "neoforge", "version": "21.1.264" },
+      "java": "java-runtime-delta",
+      "manifest": "https://raw.githubusercontent.com/totalniy/Poliver/main/distribution/monotopia/manifest.json",
+      "accent": "#4fb3ff",
+      "memoryMb": 6144
+    }
+  ]
+}
