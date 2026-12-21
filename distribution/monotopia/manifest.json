@@ -1,5 +1,5 @@
 {
- "version": "2026.12.21",
+ "version": "2026.12.21a",
  "managed": [
   "mods"
  ],
@@ -908,10 +908,10 @@
    "size": 299471
   },
   {
-   "path": "mods/TMT-MoscaregionMons-1.4.1.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.21/mods__TMT-MoscaregionMons-1.4.1.jar",
-   "sha1": "a37d266b4ac9797d550f5997a583c4f190ceb642",
-   "size": 877266
+   "path": "mods/TMT-MoscaregionMons-1.4.2.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.21/mods__TMT-MoscaregionMons-1.4.2.jar",
+   "sha1": "aca2798627b7cad489931bbedda84bfc16600f09",
+   "size": 914014
   },
   {
    "path": "mods/TMT-RealisticPatch-3.2.0.jar",
@@ -1757,9 +1757,9 @@
   },
   {
    "path": "config/entityculling.json",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__entityculling.json",
-   "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b",
-   "size": 2248,
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.21/config__entityculling-2.json",
+   "sha1": "2dbc1728bff520c6e238f7cf0e52a3a3d5d3f464",
+   "size": 2273,
    "once": true
   },
   {
