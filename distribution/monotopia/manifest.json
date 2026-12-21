@@ -1,5 +1,5 @@
 {
- "version": "2026.12.20",
+ "version": "2026.12.21",
  "managed": [
   "mods"
  ],
@@ -908,10 +908,10 @@
    "size": 299471
   },
   {
-   "path": "mods/TMT-MoscaregionMons-1.4.0.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMT-MoscaregionMons-1.4.0.jar",
-   "sha1": "83a9ccc96de374eb960f90e336aaa892223ae1d4",
-   "size": 808757
+   "path": "mods/TMT-MoscaregionMons-1.4.1.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.21/mods__TMT-MoscaregionMons-1.4.1.jar",
+   "sha1": "a37d266b4ac9797d550f5997a583c4f190ceb642",
+   "size": 877266
   },
   {
    "path": "mods/TMT-RealisticPatch-3.2.0.jar",
