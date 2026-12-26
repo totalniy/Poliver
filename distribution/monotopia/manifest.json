@@ -1,5 +1,5 @@
 {
- "version": "2026.12.21a",
+ "version": "2026.12.26",
  "managed": [
   "mods"
  ],
@@ -944,10 +944,10 @@
    "size": 3096
   },
   {
-   "path": "mods/TMTgyms-2.74.2.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__TMTgyms-2.74.2.jar",
-   "sha1": "2833631c565708fbb0d827ee98af38fd8c1163b0",
-   "size": 482431
+   "path": "mods/TMTgyms-2.74.4.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.26/mods__TMTgyms-2.74.4.jar",
+   "sha1": "7017ddb100248eb2b5e5f33dd77ceb86ec713979",
+   "size": 485965
   },
   {
    "path": "mods/TMTphone-1.36.4.jar",
