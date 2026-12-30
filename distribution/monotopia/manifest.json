@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.30a",
+  "version": "2026.12.31",
   "managed": [
     "mods"
   ],
@@ -962,10 +962,10 @@
       "size": 484271
     },
     {
-      "path": "mods/TMTphone-2.5.0.jar",
-      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30a/mods__TMTphone-2.5.0.jar",
-      "sha1": "3275a6e43d158b04811ac63f537df1bafc4d8323",
-      "size": 2302850
+      "path": "mods/TMTphone-2.6.0.jar",
+      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.31/mods__TMTphone-2.6.0.jar",
+      "sha1": "63b8b9853d0cb715812cca923e1d334ca09b36c0",
+      "size": 2317945
     },
     {
       "path": "mods/TMTphotoshoot-3.3.1.jar",
