@@ -1,5 +1,5 @@
 {
- "version": "2026.12.26",
+ "version": "2026.12.30",
  "managed": [
   "mods"
  ],
@@ -206,6 +206,12 @@
    "size": 127915408
   },
   {
+   "path": "mods/Cobblemon_Legends_Reborn-3.0.0-neoforge.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__Cobblemon_Legends_Reborn-3.0.0-neoforge.jar",
+   "sha1": "83ffb202d7f4062b0cfb24cd78fddd29b1e4a999",
+   "size": 186490
+  },
+  {
    "path": "mods/cobblemonalphas-1.4.1.jar",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__cobblemonalphas-1.4.1.jar",
    "sha1": "d68af5b3b2a6384ffb5a577545917bd62e7bac5b",
@@ -234,12 +240,6 @@
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__cobblemonraiddens-neoforge-0.10.1_1.21.1.jar",
    "sha1": "c8a59998f39284b936dbd7da5ef08be88a732579",
    "size": 2692216
-  },
-  {
-   "path": "mods/Cobblemon_Legends_Reborn-3.0.0-neoforge.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__Cobblemon_Legends_Reborn-3.0.0-neoforge.jar",
-   "sha1": "83ffb202d7f4062b0cfb24cd78fddd29b1e4a999",
-   "size": 186490
   },
   {
    "path": "mods/cobblenav-neoforge-2.2.5.jar",
@@ -386,12 +386,6 @@
    "size": 861829
   },
   {
-   "path": "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__entityculling-neoforge-1.11.3-mc1.21.1.jar",
-   "sha1": "f122f84f329793675b2625d51b77f990d7de3579",
-   "size": 1510075
-  },
-  {
    "path": "mods/entity_model_features-3.3.12-1.21-neoforge.jar",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__entity_model_features-3.3.12-1.21-neoforge.jar",
    "sha1": "e9a163b77243cdfcb0ad3d698dc48a60cb8710e9",
@@ -402,6 +396,12 @@
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__entity_texture_features-7.2.6-1.21-neoforge.jar",
    "sha1": "1a77ddb156daa4125c205424f05f0fa861517d9c",
    "size": 807089
+  },
+  {
+   "path": "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__entityculling-neoforge-1.11.3-mc1.21.1.jar",
+   "sha1": "f122f84f329793675b2625d51b77f990d7de3579",
+   "size": 1510075
   },
   {
    "path": "mods/exotic_worlds-1.1.4-mc1.21.1.jar",
@@ -710,16 +710,16 @@
    "size": 1223197
   },
   {
-   "path": "mods/particlerain-4.0.0-alpha.3-1.21.1-neoforge.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__particlerain-4.0.0-alpha.3-1.21.1-neoforge.jar",
-   "sha1": "7bb0ed3bb373e9b39eca66105f2f88b3d09d3997",
-   "size": 539024
-  },
-  {
    "path": "mods/particle_core-0.3.3-1.21-neoforge.jar",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__particle_core-0.3.3-1.21-neoforge.jar",
    "sha1": "f859d68818e522fb00056d3ed1603ca4300eb681",
    "size": 138375
+  },
+  {
+   "path": "mods/particlerain-4.0.0-alpha.3-1.21.1-neoforge.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__particlerain-4.0.0-alpha.3-1.21.1-neoforge.jar",
+   "sha1": "7bb0ed3bb373e9b39eca66105f2f88b3d09d3997",
+   "size": 539024
   },
   {
    "path": "mods/Patchouli-1.21.1-93-NEOFORGE.jar",
@@ -908,10 +908,10 @@
    "size": 299471
   },
   {
-   "path": "mods/TMT-MoscaregionMons-1.4.2.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.21/mods__TMT-MoscaregionMons-1.4.2.jar",
-   "sha1": "aca2798627b7cad489931bbedda84bfc16600f09",
-   "size": 914014
+   "path": "mods/TMT-MoscaregionMons-1.5.2.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMT-MoscaregionMons-1.5.2.jar",
+   "sha1": "88503addc06642f0e04a355f555e9bc391ddf60c",
+   "size": 1390179
   },
   {
    "path": "mods/TMT-RealisticPatch-3.2.0.jar",
@@ -920,16 +920,22 @@
    "size": 171747
   },
   {
+   "path": "mods/TMTawards-1.18.0.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTawards-1.18.0.jar",
+   "sha1": "2fe4b9132e475f0f93a53fe580c3c2dc925226db",
+   "size": 506933
+  },
+  {
    "path": "mods/tmtbalancehelper-1.1.0.jar",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__tmtbalancehelper-1.1.0.jar",
    "sha1": "79e74db1fb1bb9c62baa7acd274d2e42eeb12830",
    "size": 164231
   },
   {
-   "path": "mods/TMTbugcatcher-2.10.3.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMTbugcatcher-2.10.3.jar",
-   "sha1": "ca664e9df766d271fa698e40856eee2e29458ec4",
-   "size": 1564146
+   "path": "mods/TMTbugcatcher-2.18.1.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTbugcatcher-2.18.1.jar",
+   "sha1": "459486e0566ea7e26537530bdd52847355b49f3d",
+   "size": 1985989
   },
   {
    "path": "mods/TMTchatextrer-1.0.7.jar",
@@ -944,34 +950,46 @@
    "size": 3096
   },
   {
-   "path": "mods/TMTgyms-2.74.4.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.26/mods__TMTgyms-2.74.4.jar",
-   "sha1": "7017ddb100248eb2b5e5f33dd77ceb86ec713979",
-   "size": 485965
+   "path": "mods/TMTfishing-2.10.3.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTfishing-2.10.3.jar",
+   "sha1": "d752ba7bba202219dd7d1cd7d218cdb4ee4a6d6b",
+   "size": 1232193
   },
   {
-   "path": "mods/TMTphone-1.36.4.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMTphone-1.36.4.jar",
-   "sha1": "a9dd0a5a7a292653032bb3d23f316becb02d43cc",
-   "size": 614746
+   "path": "mods/TMTgyms-2.74.5.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTgyms-2.74.5.jar",
+   "sha1": "eccb33309f87113a5f1ea8e3842dc0709e201d73",
+   "size": 484271
   },
   {
-   "path": "mods/TMTphotoshoot-2.11.4.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMTphotoshoot-2.11.4.jar",
-   "sha1": "7d62df6924f6ab380cf33199f9b063b08e062928",
-   "size": 6791122
+   "path": "mods/TMTphone-2.4.4.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTphone-2.4.4.jar",
+   "sha1": "740b3a7a79be0a263ce8476a2862dfdf33a04e0e",
+   "size": 2141634
   },
   {
-   "path": "mods/tmtplaytime-1.3.2.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__tmtplaytime-1.3.2.jar",
-   "sha1": "dc007687313096d38f7a7a54210f3dc8e1b14357",
-   "size": 2476290
+   "path": "mods/TMTphotoshoot-3.3.0.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTphotoshoot-3.3.0.jar",
+   "sha1": "c364e318c5cb239d406a725ca23820b52d32ac31",
+   "size": 7187293
   },
   {
-   "path": "mods/TMTpvprating-1.18.0.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMTpvprating-1.18.0.jar",
-   "sha1": "7491c3ee5346033c843cb5eb04b94a951a1a78d1",
-   "size": 6714351
+   "path": "mods/tmtplaytime-1.3.3.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__tmtplaytime-1.3.3.jar",
+   "sha1": "37df0e270ddef47049528f324f44704c97610134",
+   "size": 2479336
+  },
+  {
+   "path": "mods/TMTpoliver-1.0.6.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__TMTpoliver-1.0.6.jar",
+   "sha1": "e5262157c8a19c9e644b66e0a7a51692f2385a3c",
+   "size": 2648189
+  },
+  {
+   "path": "mods/TMTpvprating-1.23.1.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTpvprating-1.23.1.jar",
+   "sha1": "8c1b42c1aa6c8f5d8feed44e1afc3901c68e27bd",
+   "size": 7088112
   },
   {
    "path": "mods/TMTraidbugfix-2.0.0.jar",
@@ -984,6 +1002,18 @@
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__TMTspawn-1.6.1.jar",
    "sha1": "8f33a15605b0150fd320b4ece631b162e57f977a",
    "size": 166906
+  },
+  {
+   "path": "mods/TMTtexturefix-1.0.0.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMTtexturefix-1.0.0.jar",
+   "sha1": "a51966526dc25eb9bc747b677812deee61a4efde",
+   "size": 136529
+  },
+  {
+   "path": "mods/TMTtitles-1.2.1.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTtitles-1.2.1.jar",
+   "sha1": "e2511ccda19dc85a83056ef5f2803f5425e913a3",
+   "size": 2538683
   },
   {
    "path": "mods/ToughAsNails-neoforge-1.21.1-10.1.0.13.jar",
@@ -1046,16 +1076,16 @@
    "size": 811432
   },
   {
-   "path": "mods/XaerosWorldMap_1.39.9_NeoForge_1.21.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__XaerosWorldMap_1.39.9_NeoForge_1.21.jar",
-   "sha1": "cee176ccb1dce03b92e0d78dcbbcae963f89bb4a",
-   "size": 943785
-  },
-  {
    "path": "mods/Xaeros_Minimap_25.2.6_NeoForge_1.21.jar",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__Xaeros_Minimap_25.2.6_NeoForge_1.21.jar",
    "sha1": "3b2d6218ece281047c18b5622ba2cbfb3780a8ba",
    "size": 1690154
+  },
+  {
+   "path": "mods/XaerosWorldMap_1.39.9_NeoForge_1.21.jar",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__XaerosWorldMap_1.39.9_NeoForge_1.21.jar",
+   "sha1": "cee176ccb1dce03b92e0d78dcbbcae963f89bb4a",
+   "size": 943785
   },
   {
    "path": "mods/yet_another_config_lib_v3-3.8.2-1.21.1-neoforge.jar",
@@ -1068,6 +1098,215 @@
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__zamega-neoforge-1.7.3.jar",
    "sha1": "a867f4a1eaa62418aa68c87cf45fe1d4514f0e07",
    "size": 2386377
+  },
+  {
+   "path": "resourcepacks/-1.21.2-Fresh-Moves-v3.1-No-Animated-Eyes.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__-1.21.2-Fresh-Moves-v3.1-No-Animated-Eyes.zip",
+   "sha1": "2cb70d79e64504d0d6641271c067df9b1e495ab8",
+   "size": 251791
+  },
+  {
+   "path": "resourcepacks/AllTheMons [R3.3].zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__AllTheMons__R3.3_.zip",
+   "sha1": "ecad7c9d89944fc222f34763e41a3bc515a2b2bb",
+   "size": 11613063
+  },
+  {
+   "path": "resourcepacks/Better_Animations.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Better_Animations.zip",
+   "sha1": "9e3617cac24cceeca1fe1091b881af854addfd88",
+   "size": 31975
+  },
+  {
+   "path": "resourcepacks/CobbleCafe.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CobbleCafe.zip",
+   "sha1": "c3c09e5033d8c907777e696bf0c4664c91d43076",
+   "size": 1213518
+  },
+  {
+   "path": "resourcepacks/Cobblemon Pokedex SFX Pack v1.0 MC1.21.1.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Cobblemon_Pokedex_SFX_Pack_v1.0_MC1.21.1.zip",
+   "sha1": "65c0018e279b66af6bce38df20442d4e4d6d5e70",
+   "size": 146122
+  },
+  {
+   "path": "resourcepacks/Cobblemon shoulder mounts V2.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Cobblemon_shoulder_mounts_V2.zip",
+   "sha1": "d0164bd887b20ec418fcff6e48585983991fdddc",
+   "size": 65781
+  },
+  {
+   "path": "resourcepacks/CobblemonLoadingBackgrounds-[1.0.2].zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CobblemonLoadingBackgrounds-_1.0.2_.zip",
+   "sha1": "1976eab776d8280e062bd5136b24bdc4dfa1a049",
+   "size": 25725321
+  },
+  {
+   "path": "resourcepacks/CobbleMotion_v1.5.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CobbleMotion_v1.5.zip",
+   "sha1": "3134282e7acd9563202a876030f127770d02f7c7",
+   "size": 2776021
+  },
+  {
+   "path": "resourcepacks/CqsAnimation.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CqsAnimation.zip",
+   "sha1": "1a96e9f50506da34ae0aff9aa23a6bb546010b38",
+   "size": 3077774
+  },
+  {
+   "path": "resourcepacks/CR - Biome Expanded Spawns - 5.8.1.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CR_-_Biome_Expanded_Spawns_-_5.8.1.zip",
+   "sha1": "579dd5869d73e04fc8d726110e3473c9458e5859",
+   "size": 811805
+  },
+  {
+   "path": "resourcepacks/Custom_fonts.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Custom_fonts.zip",
+   "sha1": "a1f7c2766994c732a7402789b34845eab5414eb2",
+   "size": 740226
+  },
+  {
+   "path": "resourcepacks/dCIM 1.0.4 .zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__dCIM_1.0.4_.zip",
+   "sha1": "01c5c4306556aa9ed629800cb8f93b05fa42df88",
+   "size": 12841360
+  },
+  {
+   "path": "resourcepacks/Dyable Mareep v1.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/resourcepacks__Dyable_Mareep_v1_fix.zip",
+   "sha1": "b77754150c87d678a04120cf11fe187a55fecd3f",
+   "size": 49446
+  },
+  {
+   "path": "resourcepacks/Flower Expansion.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Flower_Expansion.zip",
+   "sha1": "5fb01cca7e635cb2183dc902a42853e5677d6846",
+   "size": 37142
+  },
+  {
+   "path": "resourcepacks/lColourful-Containers8.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__lColourful-Containers8.zip",
+   "sha1": "3d34b84102233b4694e25f63c179c7295ff33683",
+   "size": 627845
+  },
+  {
+   "path": "resourcepacks/MC Swords for Honedge Line V2.0.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__MC_Swords_for_Honedge_Line_V2.0.zip",
+   "sha1": "1efc1cc75ef62af5d36f3e4d83a5e95e88828de1",
+   "size": 278780
+  },
+  {
+   "path": "resourcepacks/TMT-Cobbleadds Version 6.0.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/resourcepacks__TMT-Cobbleadds_Version_6.0.zip",
+   "sha1": "10064cc00f455fbcaff796b92993127d638ac0f6",
+   "size": 372962
+  },
+  {
+   "path": "resourcepacks/tmt-no-legend-fossils.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__tmt-no-legend-fossils.zip",
+   "sha1": "1960539b15734c1b6678f19b7e11473756fd408a",
+   "size": 1658
+  },
+  {
+   "path": "resourcepacks/TMT-Origmons.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__TMT-Origmons.zip",
+   "sha1": "9110377c71469e5a578ad07b745ab1471089f431",
+   "size": 365100
+  },
+  {
+   "path": "resourcepacks/tmt-ride-seats.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__tmt-ride-seats.zip",
+   "sha1": "4ad5be1642b3f4e49514a2d2c04d0b2bc49c34a6",
+   "size": 50848
+  },
+  {
+   "path": "resourcepacks/TmtInteractionFix.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__TmtInteractionFix.zip",
+   "sha1": "2396abc246a45fdfd8ff1f081ecfa5c3f738325b",
+   "size": 39064
+  },
+  {
+   "path": "resourcepacks/WildEncounters_1.4_TMTfix.zip",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__WildEncounters_1.4_TMTfix.zip",
+   "sha1": "ec35521af693be41fe1a650c85d63d8aea273f85",
+   "size": 16886
+  },
+  {
+   "path": "config/_tmt_backup/common.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup__common.toml",
+   "sha1": "082cc0027ba0a284983bc4abd038007eb9ef93cd",
+   "size": 13028,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup/expandedfoodsystem.properties",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup__expandedfoodsystem.properties",
+   "sha1": "20c69bc572d617075c2bed3f7767d8cfca5e4bc5",
+   "size": 8055,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup/thirst.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup__thirst.toml",
+   "sha1": "420855eb99821465dcd85188a9b38994bb3667ef",
+   "size": 661,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/bodyhygiene_common.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__bodyhygiene_common.toml",
+   "sha1": "6b4a8ee4288f3414ea62db8191c110fe610024c4",
+   "size": 435,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/expandedfoodsystem.properties",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__expandedfoodsystem.properties",
+   "sha1": "23aed55a0fbf6bfa7cb86e3d4957303bf1980f6c",
+   "size": 8270,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/hotbath-common.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__hotbath-common.toml",
+   "sha1": "c30e32c5229858f7bfd0202d3ea5ad79f4e123da",
+   "size": 1998,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/peakstamina_common.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__peakstamina_common.toml",
+   "sha1": "4803e36e6e519ca43c61952669621832c2c0db1c",
+   "size": 13025,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/peakstamina_experimental.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__peakstamina_experimental.toml",
+   "sha1": "7ddff4c0e290d34770a4f2ac71d9747c07c2d19e",
+   "size": 3084,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/thick_air-common.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__thick_air-common.toml",
+   "sha1": "96710f8bf6f4b88b6a4142006afdb0481a295054",
+   "size": 1633,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/toughasnails_temperature.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__toughasnails_temperature.toml",
+   "sha1": "67ec5901a3085a0a055dd77de6fad8a1bfe9e955",
+   "size": 2735,
+   "once": true
+  },
+  {
+   "path": "config/_tmt_backup2/toughasnails_thirst.toml",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__toughasnails_thirst.toml",
+   "sha1": "1e6b47cda9c0be1569986b1fb71145e50582d8a1",
+   "size": 662,
+   "once": true
   },
   {
    "path": "config/accessories.json5",
@@ -1371,6 +1610,13 @@
    "once": true
   },
   {
+   "path": "config/cobblemon_linkie.json",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__cobblemon_linkie.json",
+   "sha1": "0b881a0ca595aab5e98571cf20f19c3a6d118fb5",
+   "size": 1458,
+   "once": true
+  },
+  {
    "path": "config/cobblemonalphas/config.json",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__cobblemonalphas__config.json",
    "sha1": "8d369bc7699f5bbd8787343a2dd5b600cb045bf0",
@@ -1462,13 +1708,6 @@
    "once": true
   },
   {
-   "path": "config/cobblemon_linkie.json",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__cobblemon_linkie.json",
-   "sha1": "0b881a0ca595aab5e98571cf20f19c3a6d118fb5",
-   "size": 1458,
-   "once": true
-  },
-  {
    "path": "config/cobblenav/client-config.json",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__cobblenav__client-config.json",
    "sha1": "e774868d1d366ffe1392f698c075802f0b55fa26",
@@ -1553,17 +1792,17 @@
    "once": true
   },
   {
-   "path": "config/coreprotectneo/database.db",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__coreprotectneo__database.db",
-   "sha1": "0f303e302b71887d89d94b9fad8992bc2f06c558",
-   "size": 94208,
-   "once": true
-  },
-  {
    "path": "config/coreprotectneo-common.toml",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__coreprotectneo-common.toml",
    "sha1": "63c334a418a3549a3a6e9ade1c76f233a11193ee",
    "size": 85,
+   "once": true
+  },
+  {
+   "path": "config/coreprotectneo/database.db",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__coreprotectneo__database.db",
+   "sha1": "0f303e302b71887d89d94b9fad8992bc2f06c558",
+   "size": 94208,
    "once": true
   },
   {
@@ -1679,6 +1918,13 @@
    "once": true
   },
   {
+   "path": "config/dynamic_fps.json",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__dynamic_fps.json",
+   "sha1": "5f36b2ea290645ee34d943220a14b54ee5ea5be5",
+   "size": 3,
+   "once": true
+  },
+  {
    "path": "config/dynamicbrightness-common.toml",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__dynamicbrightness-common.toml",
    "sha1": "ea12898a561bfd7cac59362f55635ac6266b1bc5",
@@ -1728,13 +1974,6 @@
    "once": true
   },
   {
-   "path": "config/dynamic_fps.json",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__dynamic_fps.json",
-   "sha1": "5f36b2ea290645ee34d943220a14b54ee5ea5be5",
-   "size": 3,
-   "once": true
-  },
-  {
    "path": "config/ecologics-common.toml",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__ecologics-common.toml",
    "sha1": "645b98094f9635e9623bfb631e5fe1f4be85127b",
@@ -1756,13 +1995,6 @@
    "once": true
   },
   {
-   "path": "config/entityculling.json",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.21/config__entityculling-2.json",
-   "sha1": "2dbc1728bff520c6e238f7cf0e52a3a3d5d3f464",
-   "size": 2273,
-   "once": true
-  },
-  {
    "path": "config/entity_model_features.json",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__entity_model_features.json",
    "sha1": "41b8dba9f4aa26ae3c7b511d6c5db3afcb7de5f9",
@@ -1774,6 +2006,13 @@
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__entity_texture_features.json",
    "sha1": "448216485327fc2d8974687e6995a8502666dbb5",
    "size": 1451,
+   "once": true
+  },
+  {
+   "path": "config/entityculling.json",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.21/config__entityculling-2.json",
+   "sha1": "2dbc1728bff520c6e238f7cf0e52a3a3d5d3f464",
+   "size": 2273,
    "once": true
   },
   {
@@ -2336,13 +2575,6 @@
    "size": 384
   },
   {
-   "path": "config/particlerain.json",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__particlerain.json",
-   "sha1": "eef0e1a490839c196e361fd963b0e219760d0542",
-   "size": 8587,
-   "once": true
-  },
-  {
    "path": "config/particle_core_config.toml",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__particle_core_config.toml",
    "sha1": "43e6c438d51b00a097df56f6625d62bd3ce8029a",
@@ -2354,6 +2586,13 @@
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__particle_core_disabled_optimizations_v2.json",
    "sha1": "b4bf74388de7da02460fe124655439bfbcf2c29a",
    "size": 1558,
+   "once": true
+  },
+  {
+   "path": "config/particlerain.json",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__particlerain.json",
+   "sha1": "eef0e1a490839c196e361fd963b0e219760d0542",
+   "size": 8587,
    "once": true
   },
   {
@@ -2595,6 +2834,20 @@
    "once": true
   },
   {
+   "path": "config/streamsreflowing-client.properties",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__streamsreflowing-client.properties",
+   "sha1": "db5931db2c5bec728eeb305bf8a6630c86ccbdad",
+   "size": 1944,
+   "once": true
+  },
+  {
+   "path": "config/streamsreflowing.properties",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__streamsreflowing.properties",
+   "sha1": "4858b7861b51beb0c91182484182a8e77625d728",
+   "size": 14386,
+   "once": true
+  },
+  {
    "path": "config/streamsreflowing/bank_features/.guide_version",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__streamsreflowing__bank_features__.guide_version",
    "sha1": "3ed49fdf397020c30adaca64f87e4bb6640ac289",
@@ -2749,20 +3002,6 @@
    "once": true
   },
   {
-   "path": "config/streamsreflowing-client.properties",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__streamsreflowing-client.properties",
-   "sha1": "db5931db2c5bec728eeb305bf8a6630c86ccbdad",
-   "size": 1944,
-   "once": true
-  },
-  {
-   "path": "config/streamsreflowing.properties",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__streamsreflowing.properties",
-   "sha1": "4858b7861b51beb0c91182484182a8e77625d728",
-   "size": 14386,
-   "once": true
-  },
-  {
    "path": "config/styled-nicknames.json",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__styled-nicknames.json",
    "sha1": "d450f04e516c37a1c0debb0d9a050bc22191cb8a",
@@ -2896,6 +3135,13 @@
    "once": true
   },
   {
+   "path": "config/tmtphone-client.json",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__tmtphone-client.json",
+   "sha1": "021f093bd8675d035dad39e4bfadece185f688c7",
+   "size": 15,
+   "once": true
+  },
+  {
    "path": "config/tmtphone/apps.json",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__tmtphone__apps.json",
    "sha1": "6d7a7b0f0f0933827147b5aff0361ff975937e0f",
@@ -2928,13 +3174,6 @@
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__tmtphone__travel.json",
    "sha1": "6cf5e44b53508a60a1f1b38c372f44480bb61b3f",
    "size": 202,
-   "once": true
-  },
-  {
-   "path": "config/tmtphone-client.json",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__tmtphone-client.json",
-   "sha1": "021f093bd8675d035dad39e4bfadece185f688c7",
-   "size": 15,
    "once": true
   },
   {
@@ -3106,17 +3345,17 @@
    "once": true
   },
   {
-   "path": "config/waves/waves.json",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__waves__waves.json",
-   "sha1": "fe0f354b3bf51a5bdebfc4ab87c989d31ff6de39",
-   "size": 217,
-   "once": true
-  },
-  {
    "path": "config/waves-common.toml",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__waves-common.toml",
    "sha1": "77926c09307d7ecc34b6a4c7a2635c6273a013ee",
    "size": 3735,
+   "once": true
+  },
+  {
+   "path": "config/waves/waves.json",
+   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config__waves__waves.json",
+   "sha1": "fe0f354b3bf51a5bdebfc4ab87c989d31ff6de39",
+   "size": 217,
    "once": true
   },
   {
@@ -3176,83 +3415,6 @@
    "once": true
   },
   {
-   "path": "config/_tmt_backup/common.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup__common.toml",
-   "sha1": "082cc0027ba0a284983bc4abd038007eb9ef93cd",
-   "size": 13028,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup/expandedfoodsystem.properties",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup__expandedfoodsystem.properties",
-   "sha1": "20c69bc572d617075c2bed3f7767d8cfca5e4bc5",
-   "size": 8055,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup/thirst.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup__thirst.toml",
-   "sha1": "420855eb99821465dcd85188a9b38994bb3667ef",
-   "size": 661,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/bodyhygiene_common.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__bodyhygiene_common.toml",
-   "sha1": "6b4a8ee4288f3414ea62db8191c110fe610024c4",
-   "size": 435,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/expandedfoodsystem.properties",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__expandedfoodsystem.properties",
-   "sha1": "23aed55a0fbf6bfa7cb86e3d4957303bf1980f6c",
-   "size": 8270,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/hotbath-common.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__hotbath-common.toml",
-   "sha1": "c30e32c5229858f7bfd0202d3ea5ad79f4e123da",
-   "size": 1998,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/peakstamina_common.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__peakstamina_common.toml",
-   "sha1": "4803e36e6e519ca43c61952669621832c2c0db1c",
-   "size": 13025,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/peakstamina_experimental.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__peakstamina_experimental.toml",
-   "sha1": "7ddff4c0e290d34770a4f2ac71d9747c07c2d19e",
-   "size": 3084,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/thick_air-common.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__thick_air-common.toml",
-   "sha1": "96710f8bf6f4b88b6a4142006afdb0481a295054",
-   "size": 1633,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/toughasnails_temperature.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__toughasnails_temperature.toml",
-   "sha1": "67ec5901a3085a0a055dd77de6fad8a1bfe9e955",
-   "size": 2735,
-   "once": true
-  },
-  {
-   "path": "config/_tmt_backup2/toughasnails_thirst.toml",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/config___tmt_backup2__toughasnails_thirst.toml",
-   "sha1": "1e6b47cda9c0be1569986b1fb71145e50582d8a1",
-   "size": 662,
-   "once": true
-  },
-  {
    "path": "defaultconfigs/ftbessentials-server.snbt",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/defaultconfigs__ftbessentials-server.snbt",
    "sha1": "ad62fd9f1fc5193d02413ad7648091d2e8edf1d4",
@@ -3260,160 +3422,10 @@
    "once": true
   },
   {
-   "path": "resourcepacks/-1.21.2-Fresh-Moves-v3.1-No-Animated-Eyes.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__-1.21.2-Fresh-Moves-v3.1-No-Animated-Eyes.zip",
-   "sha1": "2cb70d79e64504d0d6641271c067df9b1e495ab8",
-   "size": 251791
-  },
-  {
-   "path": "resourcepacks/AllTheMons [R3.3].zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__AllTheMons__R3.3_.zip",
-   "sha1": "ecad7c9d89944fc222f34763e41a3bc515a2b2bb",
-   "size": 11613063
-  },
-  {
-   "path": "resourcepacks/Better_Animations.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Better_Animations.zip",
-   "sha1": "9e3617cac24cceeca1fe1091b881af854addfd88",
-   "size": 31975
-  },
-  {
-   "path": "resourcepacks/CobbleCafe.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CobbleCafe.zip",
-   "sha1": "c3c09e5033d8c907777e696bf0c4664c91d43076",
-   "size": 1213518
-  },
-  {
-   "path": "resourcepacks/Cobblemon Pokedex SFX Pack v1.0 MC1.21.1.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Cobblemon_Pokedex_SFX_Pack_v1.0_MC1.21.1.zip",
-   "sha1": "65c0018e279b66af6bce38df20442d4e4d6d5e70",
-   "size": 146122
-  },
-  {
-   "path": "resourcepacks/Cobblemon shoulder mounts V2.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Cobblemon_shoulder_mounts_V2.zip",
-   "sha1": "d0164bd887b20ec418fcff6e48585983991fdddc",
-   "size": 65781
-  },
-  {
-   "path": "resourcepacks/CobblemonLoadingBackgrounds-[1.0.2].zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CobblemonLoadingBackgrounds-_1.0.2_.zip",
-   "sha1": "1976eab776d8280e062bd5136b24bdc4dfa1a049",
-   "size": 25725321
-  },
-  {
-   "path": "resourcepacks/CobbleMotion_v1.5.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CobbleMotion_v1.5.zip",
-   "sha1": "3134282e7acd9563202a876030f127770d02f7c7",
-   "size": 2776021
-  },
-  {
-   "path": "resourcepacks/CqsAnimation.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CqsAnimation.zip",
-   "sha1": "1a96e9f50506da34ae0aff9aa23a6bb546010b38",
-   "size": 3077774
-  },
-  {
-   "path": "resourcepacks/CR - Biome Expanded Spawns - 5.8.1.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__CR_-_Biome_Expanded_Spawns_-_5.8.1.zip",
-   "sha1": "579dd5869d73e04fc8d726110e3473c9458e5859",
-   "size": 811805
-  },
-  {
-   "path": "resourcepacks/Custom_fonts.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Custom_fonts.zip",
-   "sha1": "a1f7c2766994c732a7402789b34845eab5414eb2",
-   "size": 740226
-  },
-  {
-   "path": "resourcepacks/dCIM 1.0.4 .zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__dCIM_1.0.4_.zip",
-   "sha1": "01c5c4306556aa9ed629800cb8f93b05fa42df88",
-   "size": 12841360
-  },
-  {
-   "path": "resourcepacks/Dyable Mareep v1.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/resourcepacks__Dyable_Mareep_v1_fix.zip",
-   "sha1": "b77754150c87d678a04120cf11fe187a55fecd3f",
-   "size": 49446
-  },
-  {
-   "path": "resourcepacks/Flower Expansion.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__Flower_Expansion.zip",
-   "sha1": "5fb01cca7e635cb2183dc902a42853e5677d6846",
-   "size": 37142
-  },
-  {
-   "path": "resourcepacks/lColourful-Containers8.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__lColourful-Containers8.zip",
-   "sha1": "3d34b84102233b4694e25f63c179c7295ff33683",
-   "size": 627845
-  },
-  {
-   "path": "resourcepacks/MC Swords for Honedge Line V2.0.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__MC_Swords_for_Honedge_Line_V2.0.zip",
-   "sha1": "1efc1cc75ef62af5d36f3e4d83a5e95e88828de1",
-   "size": 278780
-  },
-  {
-   "path": "resourcepacks/TMT-Cobbleadds Version 6.0.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__TMT-Cobbleadds_Version_6.0.zip",
-   "sha1": "56aa8934229ce85dddbe80a5c7b68983e51d504f",
-   "size": 372363
-  },
-  {
-   "path": "resourcepacks/tmt-no-legend-fossils.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__tmt-no-legend-fossils.zip",
-   "sha1": "1960539b15734c1b6678f19b7e11473756fd408a",
-   "size": 1658
-  },
-  {
-   "path": "resourcepacks/TMT-Origmons.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__TMT-Origmons.zip",
-   "sha1": "9110377c71469e5a578ad07b745ab1471089f431",
-   "size": 365100
-  },
-  {
-   "path": "resourcepacks/tmt-ride-seats.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__tmt-ride-seats.zip",
-   "sha1": "4ad5be1642b3f4e49514a2d2c04d0b2bc49c34a6",
-   "size": 50848
-  },
-  {
-   "path": "resourcepacks/TmtInteractionFix.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__TmtInteractionFix.zip",
-   "sha1": "2396abc246a45fdfd8ff1f081ecfa5c3f738325b",
-   "size": 39064
-  },
-  {
-   "path": "resourcepacks/WildEncounters_1.4_TMTfix.zip",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/resourcepacks__WildEncounters_1.4_TMTfix.zip",
-   "sha1": "ec35521af693be41fe1a650c85d63d8aea273f85",
-   "size": 16886
-  },
-  {
-   "path": "mods/TMTpoliver-1.0.6.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/mods__TMTpoliver-1.0.6.jar",
-   "sha1": "e5262157c8a19c9e644b66e0a7a51692f2385a3c",
-   "size": 2648189
-  },
-  {
    "path": "shaderpacks/photon_v1.2a.zip",
    "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.10/shaderpacks__photon_v1.2a.zip",
    "sha1": "6ad7e57f22ceb5530b168d077414abc8387c9b04",
    "size": 3737845
-  },
-  {
-   "path": "mods/TMTawards-1.12.1.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMTawards-1.12.1.jar",
-   "sha1": "019efe66f8fdaa2c01cff65096d9c7411a8a1965",
-   "size": 382745
-  },
-  {
-   "path": "mods/TMTtexturefix-1.0.0.jar",
-   "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.20/mods__TMTtexturefix-1.0.0.jar",
-   "sha1": "a51966526dc25eb9bc747b677812deee61a4efde",
-   "size": 136529
   }
  ],
  "graphics": {
