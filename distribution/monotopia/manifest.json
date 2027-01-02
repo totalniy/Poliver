@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.31",
+  "version": "2027.01.02",
   "managed": [
     "mods"
   ],
@@ -908,10 +908,10 @@
       "size": 299471
     },
     {
-      "path": "mods/TMT-MoscaregionMons-1.5.3.jar",
-      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30a/mods__TMT-MoscaregionMons-1.5.3.jar",
-      "sha1": "4675ee4f8976b3c7f8db81960a0a478cf30bb231",
-      "size": 1390812
+      "path": "mods/TMT-MoscaregionMons-1.5.4.jar",
+      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2027.01.02/mods__TMT-MoscaregionMons-1.5.4.jar",
+      "sha1": "f9c9a290ca9ea2c78fa9a4562b6b09d999ace8fc",
+      "size": 1390836
     },
     {
       "path": "mods/TMT-RealisticPatch-3.2.0.jar",
@@ -920,10 +920,10 @@
       "size": 171747
     },
     {
-      "path": "mods/TMTawards-1.18.1.jar",
-      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30a/mods__TMTawards-1.18.1.jar",
-      "sha1": "637558796078d95f214b8565cb009667e00556b2",
-      "size": 508985
+      "path": "mods/TMTawards-1.19.0.jar",
+      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2027.01.02/mods__TMTawards-1.19.0.jar",
+      "sha1": "1fa537533524b71ddabdcb20e7e969d5d62c62b5",
+      "size": 509762
     },
     {
       "path": "mods/tmtbalancehelper-1.1.0.jar",
@@ -962,10 +962,10 @@
       "size": 484271
     },
     {
-      "path": "mods/TMTphone-2.6.0.jar",
-      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.31/mods__TMTphone-2.6.0.jar",
-      "sha1": "63b8b9853d0cb715812cca923e1d334ca09b36c0",
-      "size": 2317945
+      "path": "mods/TMTphone-2.6.1.jar",
+      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2027.01.02/mods__TMTphone-2.6.1.jar",
+      "sha1": "00aaa42668f14eca810c2fa62234a1da6c05dfe7",
+      "size": 2318264
     },
     {
       "path": "mods/TMTphotoshoot-3.3.1.jar",
@@ -1010,10 +1010,10 @@
       "size": 136529
     },
     {
-      "path": "mods/TMTtitles-1.2.1.jar",
-      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2026.12.30/mods__TMTtitles-1.2.1.jar",
-      "sha1": "e2511ccda19dc85a83056ef5f2803f5425e913a3",
-      "size": 2538683
+      "path": "mods/TMTtitles-1.2.2.jar",
+      "url": "https://github.com/totalniy/Poliver/releases/download/monotopia-2027.01.02/mods__TMTtitles-1.2.2.jar",
+      "sha1": "77d71e2ae7f0783e1df17e93665f7c41c840094a",
+      "size": 2539237
     },
     {
       "path": "mods/ToughAsNails-neoforge-1.21.1-10.1.0.13.jar",
